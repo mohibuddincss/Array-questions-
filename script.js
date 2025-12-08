@@ -61,6 +61,46 @@ name.sort()
 console.log(name);
 
 // 13. Reverse the order of an array of numbers using reverse().
-let 
+let numbers = [1,2,3,4,5];
+numbers.reverse();
+console.log(numbers);
 
+
+// 14. Use indexOf() to find the index of "Blue" in a colors array.
+let color = ["black" , "white" , "red" , "mahroon"];
+let index = color.indexOf("mahroon");
+console.log(index);
+
+// 15. Add three new items to an empty array using push().
+
+let item = [];
+item.push(1, 2, 3);
+console.log(item);
+
+// 16. Remove the middle item from an array of 5 numbers using splice().
+let items = ["item-1" , "item-2" , "item-3" , "item-4" , "item-5"];
+items.splice(2,1);
+console.log(items);
+
+// 17. Create a string "HTML CSS JavaScript" and convert it to an array using split().
+let str = "HTML CSS JavaScript";
+let arr = str.split(" ");
+console.log(arr);
+
+// 18. Create an array ['a', 'b', 'c'], reverse it, then join it with - in between.
+let array = ['a' , 'b' , 'c'];
+let reslt = array.reverse().join('-');
+console.log(reslt);
+
+// 19. Check if "Karachi" exists in an array using indexOf() and show its index.
+var cityNo = ["Quetta" , "Lahore" , "Karachi", "Islamabad"];
+let rslt=cityNo.indexOf("Karachi");
+console.log(rslt);
+
+// 20. Concatenate two arrays of even and odd numbers using concat() and then reverse them.
+let arr_1 = [1,2,3];
+let arr_2 = [4,5,6,7];
+let combine = arr_1.concat(arr_2).reverse();
+console.log(combine);
+ 
 
